@@ -11,7 +11,7 @@ This is the guide website for Synce, showcasing features, usage instructions, an
 - Provide an overview of Synce's features
 - Guide users on how to use the app
 - Offer download links for Android and Windows platforms
-- Serve as the main landing page for synce.natanim.dev
+- Serve as the main landing page for synce.natanim.com
 
 ## License
 
