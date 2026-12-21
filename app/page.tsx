@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 
 const RELEASES_URL = 'https://github.com/natanim-kemal/synce/releases/latest';
+const WEB_APP_URL = 'https://app.synce.natanim.com';
 
 type Asset = { name: string; size: number; url: string };
 type Downloads = { windows: Asset[]; android: Asset[]; version: string | null };
@@ -223,6 +224,9 @@ export default async function Home() {
             </p>
             <div className="hero-actions">
               <a className="btn btn-primary" href="#download">Get Synce <ArrowRight size={15} /></a>
+              <a className="btn btn-quiet" href={WEB_APP_URL} target="_blank" rel="noopener noreferrer">
+                Try in your browser <ArrowUpRight size={15} />
+              </a>
               <a className="btn btn-quiet" href="#how-it-works">See how it works</a>
             </div>
           </div>
@@ -305,6 +309,15 @@ export default async function Home() {
               stay in sync from the first open.
               {downloads.version ? ` Latest release ${downloads.version}.` : ''}
             </p>
+            <a
+              className="btn btn-primary"
+              href={WEB_APP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ marginTop: 20 }}
+            >
+              Open the web app <ArrowUpRight size={14} />
+            </a>
           </div>
           <div className="download-grid">
             <DownloadCard
@@ -348,6 +361,7 @@ export default async function Home() {
             </div>
             <div>
               <h4>Downloads</h4>
+              <a href={WEB_APP_URL} target="_blank" rel="noopener noreferrer">Web app</a>
               <a href={RELEASES_URL} target="_blank" rel="noopener noreferrer">Windows</a>
               <a href={RELEASES_URL} target="_blank" rel="noopener noreferrer">Android</a>
               <a href={RELEASES_URL} target="_blank" rel="noopener noreferrer">All releases</a>
