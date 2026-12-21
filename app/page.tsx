@@ -220,14 +220,13 @@ export default async function Home() {
             <h1>Every PDF,<br /><span>on every device.</span></h1>
             <p className="hero-lede">
               Save a document once and read it anywhere. Synce keeps your PDFs in step across
-              phone and desktop, <strong>online or completely offline.</strong>
+              phone and desktop.
             </p>
             <div className="hero-actions">
               <a className="btn btn-primary" href="#download">Get Synce <ArrowRight size={15} /></a>
               <a className="btn btn-quiet" href={WEB_APP_URL} target="_blank" rel="noopener noreferrer">
                 Try in your browser <ArrowUpRight size={15} />
               </a>
-              <a className="btn btn-quiet" href="#how-it-works">See how it works</a>
             </div>
           </div>
           <div className="reveal delay-1">
